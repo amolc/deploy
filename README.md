@@ -48,3 +48,28 @@ Add the following secrets:
 ---
 
 **Note:** Ensure your server's firewall allows SSH (Port 22) connections from GitHub Actions' IP ranges, or simply keep Port 22 open to the public if secured with key-based authentication.
+
+
+Write a small note about Pm2 installation and starting it.
+
+### Pm2 Installation and Starting
+
+```bash
+npm install -g pm2
+```
+
+### Pm2 Starting
+
+```bash
+pm2 start rundhango.sh --name dhango
+```
+
+
+```bash
+pm2 list
+```
+
+
+
+
+
